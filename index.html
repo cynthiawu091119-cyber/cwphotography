@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cynthia Wu — Photography Portfolio</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo">CYNTHIA WU</a>
+    <div class="nav-links">
+      <a href="#work">Selected Work</a>
+      <a href="#about">Studio</a>
+      <a href="#contact">Inquire</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <p class="eyebrow">PHOTOGRAPHY PORTFOLIO &bull; AVAILABLE WORLDWIDE</p>
+    <h1>Visual storytelling shaped by <em>natural light</em> and quiet stillness.</h1>
+    <div class="hero-image-wrapper">
+      <img src="images/hero.jpg" alt="Featured landscape by Cynthia Wu">
+    </div>
+  </header>
+
+  <section id="work" class="section">
+    <div class="section-header">
+      <h2>Selected Works</h2>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All (08)</button>
+        <button class="filter-btn" data-filter="landscape">Landscapes</button>
+        <button class="filter-btn" data-filter="portrait">Portraits</button>
+      </div>
+    </div>
+
+    <div class="gallery">
+      <article class="gallery-item" data-category="portrait">
+        <div class="img-box">
+          <img src="images/photo1.jpg" alt="Between portrait">
+        </div>
+        <div class="caption">
+          <span class="title">01. Between</span>
+          <span class="meta">35mm Film &bull; Cambridge, MA</span>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-category="portrait">
+        <div class="img-box">
+          <img src="images/photo2.jpg" alt="Elsewhere portrait">
+        </div>
+        <div class="caption">
+          <span class="title">02. Elsewhere</span>
+          <span class="meta">35mm Film &bull; Lake Placid, NY</span>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-category="portrait">
+        <div class="img-box">
+          <img src="images/photo3.jpg" alt="In Passing portrait">
+        </div>
+        <div class="caption">
+          <span class="title">03. In Passing</span>
+          <span class="meta">35mm Film &bull; Cambridge, MA</span>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-category="portrait">
+        <div class="img-box">
+          <img src="images/photo4.jpg" alt="Looking Back portrait">
+        </div>
+        <div class="caption">
+          <span class="title">04. Looking Back</span>
+          <span class="meta">35mm Film &bull; Lake Placid, NY</span>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-category="landscape">
+        <div class="img-box">
+          <img src="images/photo5.jpg" alt="Palace landscape">
+        </div>
+        <div class="caption">
+          <span class="title">05. Palace</span>
+          <span class="meta">35mm Film &bull; Lake Placid, NY</span>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-category="landscape">
+        <div class="img-box">
+          <img src="images/photo6.jpg" alt="Autumn landscape">
+        </div>
+        <div class="caption">
+          <span class="title">06. Autumn</span>
+          <span class="meta">35mm Film &bull; Concord, MA</span>
+        </div>
+      </article>
+
+      <article class="gallery-item" data-category="landscape">
+        <div class="img-box">
+          <img src="images/photo7.jpg" alt="Nights landscape">
+        </div>
+        <div class="caption">
+          <span class="title">07. Nights</span>
+          <span class="meta">35mm Film &bull; Concord, MA</span>
+        </div>
+      </article>
+      <article class="gallery-item" data-category="landscape">
+        <div class="img-box">
+          <img src="images/photo8.jpg" alt="snowy landscape">
+        </div>
+        <div class="caption">
+          <span class="title">8. Bridge</span>
+          <span class="meta">35mm Film &bull; Lake Placid, NY</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="section about-section">
+    <div class="about-grid">
+      <img src="images/profile.jpg" alt="Cynthia Wu" class="about-img">
+      <div class="about-content">
+        <p class="eyebrow">ABOUT CYNTHIA</p>
+        <h2>Crafting timeless imagery with patience and intention.</h2>
+        <p>Working across both film and digital photography, Cynthia Wu creates understated, deeply human photographs for portrait and landscape series.</p>
+        <div class="credits">
+          <div>
+            <strong>FOCUS</strong>
+            <p>Portraits &amp; Landscapes</p>
+          </div>
+          <div>
+            <strong>AVAILABILITY</strong>
+            <p> Fine Art Prints</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact-section">
+    <p class="eyebrow">COMMISSIONS &amp; PRINTS</p>
+    <h2>Let’s create something memorable.</h2>
+    <form id="contact-form" class="contact-form">
+      <div class="input-row">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+      </div>
+      <textarea id="message" rows="4" placeholder="Share your project timeline, location, or print inquiry..." required></textarea>
+      <button type="submit" class="btn">Send Inquiry</button>
+      <p id="form-status" class="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <span>&copy; 2026 Cynthia Wu Photography</span>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">Behance</a>
+      <a href="mailto:cynthiawu091119@gmail.com">cynthiawu091119@gmail.com</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close">&times;</button>
+    <button class="lightbox-prev">&#8592;</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="Expanded view">
+      <p id="lightbox-caption"></p>
+    </div>
+    <button class="lightbox-next">&#8594;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
